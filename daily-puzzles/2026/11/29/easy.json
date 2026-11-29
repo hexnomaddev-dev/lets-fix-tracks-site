@@ -1,0 +1,73 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-11-29_easy",
+  "title": "The Viaduct at Dusk",
+  "difficulty": "easy",
+  "gridSize": 6,
+  "terminals": {
+    "start": {
+      "row": 2,
+      "col": 5,
+      "piece": "TOP_RIGHT",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 0,
+      "col": 4,
+      "piece": "TOP_LEFT",
+      "externalSide": "NORTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      5,
+      4,
+      3,
+      3,
+      2
+    ],
+    "cols": [
+      0,
+      3,
+      5,
+      5,
+      5,
+      2
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 2,
+        "col": 4,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "piece": "TOP_RIGHT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 3,
+        "col": 0
+      },
+      {
+        "row": 4,
+        "col": 5
+      },
+      {
+        "row": 0,
+        "col": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-11-29_medium",
+  "title": "Beneath the Platform Canopy",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 2,
+      "col": 8,
+      "piece": "HORIZONTAL",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 0,
+      "col": 4,
+      "piece": "TOP_LEFT",
+      "externalSide": "NORTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      2,
+      4,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      0
+    ],
+    "cols": [
+      0,
+      0,
+      5,
+      8,
+      8,
+      6,
+      2,
+      1,
+      1
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 6,
+        "col": 5,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "piece": "VERTICAL"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
