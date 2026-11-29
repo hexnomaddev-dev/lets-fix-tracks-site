@@ -1,0 +1,46 @@
+{
+  "recoveryHistory": [],
+  "date": "2026-11-29",
+  "packageId": "b79fe5c51db8efaa437500656fdfaf5820f281c762bcbaf2875fbc8b1469c4e5",
+  "batchId": "0f697642ad50e959057296fd78c54377f36c199d544033e35ee1ce092b08e6e7",
+  "mode": "scheduled",
+  "schedulerRunId": 46204788323,
+  "phase": "Verify all five public HTTPS files",
+  "state": "PUBLISHED_VERIFIED",
+  "updatedAt": "2026-11-29T00:07:24.548Z",
+  "commit": "af5bb689d8cb9b9d0a9c7df68b56ff2613b42806",
+  "deploymentIntent": {
+    "correlation": "b31fab10-04c9-4cb9-b6d9-f3b7a9a872b2",
+    "requestedAt": "2026-11-29T00:06:54.509Z"
+  },
+  "deployment": {
+    "status": "success",
+    "url": "https://github.com/hexnomaddev-dev/lets-fix-tracks-site/actions/runs/46204819767",
+    "runId": 46204819767,
+    "commit": "94279c08e603a88a08befc4fbe59306224bc2b55",
+    "completedAt": "2026-11-29T00:07:24Z"
+  },
+  "url": "https://hexnomaddev-dev.github.io/lets-fix-tracks-site/daily-puzzles/2026/11/29/manifest.json",
+  "verifiedFiles": [
+    "easy.json",
+    "medium.json",
+    "hard.json",
+    "expert.json",
+    "manifest.json"
+  ],
+  "verifiedAt": "2026-11-29T00:07:26.903Z",
+  "checksums": {
+    "easy.json": "9ba435614ed50e32338c1f9cc7af10c93ef2c7fb6a9160f39427375508ba7c0d",
+    "medium.json": "aa4cd0ea678500cebfa827958a09e8a722070100c40cd0583dc352c5e55d09f4",
+    "hard.json": "9a6c39b3d1897e08f32720b989488d3bace8f91b6961d5b25d27c04af3d42114",
+    "expert.json": "2c39909fa4009b61f879510877fb4fc28ef50c97b338c9af8c1a7b98a46605a8",
+    "manifest.json": "5b92494bd7d60122c28a036e67e429d240811cdb917ee0515fc03e8843f2b984"
+  },
+  "publishedAt": "2026-11-29T00:07:24Z",
+  "error": null,
+  "errorCode": null,
+  "failedPhase": null,
+  "failedAt": null,
+  "failedSchedulerRunId": null,
+  "recoverable": false
+}
