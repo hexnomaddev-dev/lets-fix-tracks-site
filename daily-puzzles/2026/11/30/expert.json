@@ -1,0 +1,74 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-11-30_expert",
+  "title": "The Twilight Local",
+  "difficulty": "expert",
+  "gridSize": 13,
+  "terminals": {
+    "start": {
+      "row": 6,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    },
+    "destination": {
+      "row": 0,
+      "col": 12,
+      "piece": "TOP_LEFT",
+      "externalSide": "NORTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      5,
+      3,
+      6,
+      8,
+      7,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cols": [
+      3,
+      3,
+      2,
+      1,
+      2,
+      3,
+      3,
+      2,
+      5,
+      4,
+      2,
+      2,
+      1
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 3,
+        "col": 5,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 3,
+        "col": 8,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "piece": "BOTTOM_LEFT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
