@@ -5,12 +5,19 @@
   "batchId": "0f697642ad50e959057296fd78c54377f36c199d544033e35ee1ce092b08e6e7",
   "mode": "scheduled",
   "schedulerRunId": 46344065388,
-  "phase": "Wait for GitHub Pages",
-  "state": "DEPLOYMENT_PENDING",
-  "updatedAt": "2026-11-30T02:58:15.274Z",
+  "phase": "Verify all five public HTTPS files",
+  "state": "VERIFICATION_PENDING",
+  "updatedAt": "2026-11-30T02:58:52.035Z",
   "commit": "53a1bc9027b0325600f98d803c8f10d1f984efdc",
   "deploymentIntent": {
     "correlation": "213536a3-d9ec-4816-a19b-8ddbe634f82c",
     "requestedAt": "2026-11-30T02:58:15.274Z"
+  },
+  "deployment": {
+    "status": "success",
+    "url": "https://github.com/hexnomaddev-dev/lets-fix-tracks-site/actions/runs/46344104983",
+    "runId": 46344104983,
+    "commit": "5d97cc9543a7b36f749481d15a7bf92bf7ac385c",
+    "completedAt": "2026-11-30T02:58:47Z"
   }
 }
