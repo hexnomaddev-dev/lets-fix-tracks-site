@@ -1,0 +1,74 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-16_expert",
+  "title": "A Deserted Goods Yard",
+  "difficulty": "expert",
+  "gridSize": 13,
+  "terminals": {
+    "start": {
+      "row": 12,
+      "col": 7,
+      "piece": "BOTTOM_LEFT",
+      "externalSide": "SOUTH"
+    },
+    "destination": {
+      "row": 4,
+      "col": 12,
+      "piece": "TOP_RIGHT",
+      "externalSide": "EAST"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      3,
+      4,
+      3,
+      3,
+      3,
+      2,
+      3,
+      3,
+      2,
+      1,
+      2,
+      2
+    ],
+    "cols": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      8,
+      4,
+      5,
+      4,
+      4,
+      4
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 8,
+        "col": 6,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 2,
+        "col": 10,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 8,
+        "col": 7,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}

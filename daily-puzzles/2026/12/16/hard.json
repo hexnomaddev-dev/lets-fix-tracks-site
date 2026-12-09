@@ -1,0 +1,60 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-16_hard",
+  "title": "The Seasons Between Departures",
+  "difficulty": "hard",
+  "gridSize": 11,
+  "terminals": {
+    "start": {
+      "row": 2,
+      "col": 10,
+      "piece": "HORIZONTAL",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 7,
+      "col": 0,
+      "piece": "BOTTOM_LEFT",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      0,
+      0,
+      3,
+      2,
+      3,
+      1,
+      3,
+      2,
+      4,
+      5,
+      3
+    ],
+    "cols": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      4,
+      3,
+      3,
+      3,
+      3,
+      1
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 4,
+        "col": 7,
+        "piece": "BOTTOM_RIGHT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
