@@ -1,0 +1,75 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-19_hard",
+  "title": "The Shadows Between the Pines",
+  "difficulty": "hard",
+  "gridSize": 11,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 0,
+      "piece": "VERTICAL",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 10,
+      "col": 9,
+      "piece": "BOTTOM_LEFT",
+      "externalSide": "SOUTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      4,
+      7,
+      7,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "cols": [
+      3,
+      2,
+      1,
+      2,
+      3,
+      3,
+      3,
+      5,
+      7,
+      3,
+      0
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 10,
+        "col": 8,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 0,
+        "col": 6,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 8,
+        "col": 8,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "piece": "BOTTOM_LEFT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-19_medium",
+  "title": "The Summer Service",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 8,
+      "col": 3,
+      "piece": "VERTICAL",
+      "externalSide": "SOUTH"
+    },
+    "destination": {
+      "row": 1,
+      "col": 8,
+      "piece": "HORIZONTAL",
+      "externalSide": "EAST"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      4,
+      2,
+      7,
+      5,
+      6,
+      2,
+      1,
+      1
+    ],
+    "cols": [
+      3,
+      3,
+      4,
+      4,
+      6,
+      4,
+      5,
+      1,
+      1
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 5,
+        "col": 4,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "piece": "BOTTOM_LEFT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 7,
+        "col": 6
+      }
+    ]
+  }
+}
