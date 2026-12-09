@@ -1,0 +1,61 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-17_medium",
+  "title": "A Forgotten Signal Cabin",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 7,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    },
+    "destination": {
+      "row": 2,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      0,
+      0,
+      3,
+      2,
+      4,
+      4,
+      3,
+      2,
+      0
+    ],
+    "cols": [
+      4,
+      6,
+      5,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 4,
+        "col": 3,
+        "piece": "BOTTOM_LEFT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 4,
+        "col": 4
+      }
+    ]
+  }
+}

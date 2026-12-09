@@ -1,0 +1,80 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-17_hard",
+  "title": "Where the Lanterns Flicker",
+  "difficulty": "hard",
+  "gridSize": 11,
+  "terminals": {
+    "start": {
+      "row": 10,
+      "col": 6,
+      "piece": "BOTTOM_LEFT",
+      "externalSide": "SOUTH"
+    },
+    "destination": {
+      "row": 0,
+      "col": 3,
+      "piece": "TOP_RIGHT",
+      "externalSide": "NORTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      5,
+      6,
+      1,
+      2,
+      2,
+      3,
+      2,
+      1,
+      6,
+      4,
+      6
+    ],
+    "cols": [
+      0,
+      0,
+      0,
+      1,
+      4,
+      4,
+      6,
+      8,
+      6,
+      6,
+      3
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 5,
+        "col": 8,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 8,
+        "col": 7,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 8,
+        "col": 5,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 4,
+        "col": 9,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 1,
+        "col": 7,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}

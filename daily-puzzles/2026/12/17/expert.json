@@ -1,0 +1,64 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-17_expert",
+  "title": "The Late Autumn Departure",
+  "difficulty": "expert",
+  "gridSize": 13,
+  "terminals": {
+    "start": {
+      "row": 9,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    },
+    "destination": {
+      "row": 2,
+      "col": 12,
+      "piece": "HORIZONTAL",
+      "externalSide": "EAST"
+    }
+  },
+  "clues": {
+    "rows": [
+      2,
+      5,
+      7,
+      1,
+      2,
+      3,
+      6,
+      5,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    "cols": [
+      3,
+      5,
+      3,
+      1,
+      2,
+      4,
+      5,
+      2,
+      1,
+      2,
+      2,
+      3,
+      1
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 3,
+        "col": 5,
+        "piece": "VERTICAL"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
