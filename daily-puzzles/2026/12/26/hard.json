@@ -1,0 +1,60 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-26_hard",
+  "title": "A Gentle Journey",
+  "difficulty": "hard",
+  "gridSize": 11,
+  "terminals": {
+    "start": {
+      "row": 10,
+      "col": 7,
+      "piece": "BOTTOM_RIGHT",
+      "externalSide": "SOUTH"
+    },
+    "destination": {
+      "row": 0,
+      "col": 5,
+      "piece": "TOP_LEFT",
+      "externalSide": "NORTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      5,
+      5,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      3,
+      3,
+      2
+    ],
+    "cols": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      5,
+      8,
+      6
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 9,
+        "col": 9,
+        "piece": "TOP_RIGHT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
