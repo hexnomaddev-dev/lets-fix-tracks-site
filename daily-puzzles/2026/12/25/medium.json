@@ -1,0 +1,91 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-25_medium",
+  "title": "A Lamplit Platform",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 6,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    },
+    "destination": {
+      "row": 8,
+      "col": 2,
+      "piece": "BOTTOM_RIGHT",
+      "externalSide": "SOUTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      0,
+      0,
+      2,
+      3,
+      4,
+      5,
+      7,
+      5,
+      5
+    ],
+    "cols": [
+      1,
+      2,
+      4,
+      3,
+      5,
+      7,
+      7,
+      2,
+      0
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 6,
+        "col": 4,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 4,
+        "col": 3
+      }
+    ]
+  }
+}
