@@ -1,0 +1,81 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-28_medium",
+  "title": "An Early Arrival",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 1,
+      "col": 8,
+      "piece": "TOP_RIGHT",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 0,
+      "col": 2,
+      "piece": "VERTICAL",
+      "externalSide": "NORTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      3,
+      3,
+      4,
+      7,
+      7,
+      3,
+      0,
+      0
+    ],
+    "cols": [
+      0,
+      0,
+      6,
+      2,
+      3,
+      3,
+      5,
+      6,
+      5
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 5,
+        "col": 5,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 1,
+        "col": 7,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 0,
+        "col": 4
+      }
+    ]
+  }
+}
