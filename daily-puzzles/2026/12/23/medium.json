@@ -1,0 +1,80 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-23_medium",
+  "title": "A Remote Passage",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 5,
+      "col": 8,
+      "piece": "TOP_RIGHT",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 0,
+      "col": 6,
+      "piece": "TOP_LEFT",
+      "externalSide": "NORTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      7,
+      1,
+      4,
+      8,
+      7,
+      3,
+      0,
+      0,
+      0
+    ],
+    "cols": [
+      6,
+      5,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      3
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 3,
+        "col": 7,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 3,
+        "col": 8,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 7,
+        "col": 5
+      },
+      {
+        "row": 6,
+        "col": 6
+      }
+    ]
+  }
+}
