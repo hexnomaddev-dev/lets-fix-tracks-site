@@ -1,0 +1,91 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-29_medium",
+  "title": "A Deserted Approach",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 4,
+      "piece": "VERTICAL",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 8,
+      "col": 2,
+      "piece": "BOTTOM_RIGHT",
+      "externalSide": "SOUTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      4,
+      3,
+      4,
+      3,
+      1,
+      4,
+      5,
+      3,
+      4
+    ],
+    "cols": [
+      3,
+      6,
+      6,
+      7,
+      6,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 7,
+        "col": 5,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 6,
+        "col": 4,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "piece": "BOTTOM_RIGHT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 7,
+        "col": 8
+      }
+    ]
+  }
+}

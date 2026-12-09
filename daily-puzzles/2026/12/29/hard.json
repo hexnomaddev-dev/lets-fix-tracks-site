@@ -1,0 +1,85 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-29_hard",
+  "title": "An Isolated Rail Yard",
+  "difficulty": "hard",
+  "gridSize": 11,
+  "terminals": {
+    "start": {
+      "row": 10,
+      "col": 10,
+      "piece": "BOTTOM_LEFT",
+      "externalSide": "SOUTH"
+    },
+    "destination": {
+      "row": 3,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      6,
+      7,
+      3,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    "cols": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      1,
+      2,
+      2,
+      5,
+      8,
+      9
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 7,
+        "col": 10,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 5,
+        "col": 10,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 0,
+        "col": 4,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 1,
+        "col": 5,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 9,
+        "col": 9,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}

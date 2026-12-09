@@ -1,0 +1,84 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-29_expert",
+  "title": "A Silent Platform",
+  "difficulty": "expert",
+  "gridSize": 13,
+  "terminals": {
+    "start": {
+      "row": 7,
+      "col": 12,
+      "piece": "BOTTOM_RIGHT",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 0,
+      "col": 9,
+      "piece": "TOP_RIGHT",
+      "externalSide": "NORTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      1,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      3,
+      0,
+      0
+    ],
+    "cols": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      4,
+      10,
+      10,
+      6
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 3,
+        "col": 11,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 3,
+        "col": 10,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 8,
+        "col": 10,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 8,
+        "col": 12,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 6,
+        "col": 10,
+        "piece": "BOTTOM_RIGHT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
