@@ -1,0 +1,80 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-30_hard",
+  "title": "Where the Platform Lights Flicker",
+  "difficulty": "hard",
+  "gridSize": 11,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 9,
+      "piece": "TOP_RIGHT",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 2,
+      "col": 0,
+      "piece": "BOTTOM_LEFT",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      7,
+      9,
+      4,
+      3,
+      5,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cols": [
+      3,
+      6,
+      6,
+      4,
+      4,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 5,
+        "col": 2,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 1,
+        "col": 8,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 3,
+        "col": 0,
+        "piece": "VERTICAL"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 2,
+        "col": 5
+      }
+    ]
+  }
+}

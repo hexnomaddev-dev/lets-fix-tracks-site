@@ -1,0 +1,68 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-30_easy",
+  "title": "Where the Rain Clouds Fade",
+  "difficulty": "easy",
+  "gridSize": 6,
+  "terminals": {
+    "start": {
+      "row": 4,
+      "col": 5,
+      "piece": "HORIZONTAL",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 1,
+      "col": 0,
+      "piece": "BOTTOM_LEFT",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      3,
+      6,
+      4,
+      3,
+      0
+    ],
+    "cols": [
+      3,
+      2,
+      1,
+      5,
+      4,
+      4
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 2,
+        "col": 3,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 5,
+        "col": 4
+      },
+      {
+        "row": 5,
+        "col": 3
+      },
+      {
+        "row": 0,
+        "col": 1
+      }
+    ]
+  }
+}
