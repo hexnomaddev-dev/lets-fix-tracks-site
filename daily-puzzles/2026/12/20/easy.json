@@ -1,0 +1,63 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-20_easy",
+  "title": "The Crossing in Winter",
+  "difficulty": "easy",
+  "gridSize": 6,
+  "terminals": {
+    "start": {
+      "row": 4,
+      "col": 5,
+      "piece": "HORIZONTAL",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 0,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "cols": [
+      1,
+      1,
+      6,
+      3,
+      2,
+      1
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 0,
+        "col": 1,
+        "piece": "HORIZONTAL"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 4,
+        "col": 1
+      },
+      {
+        "row": 4,
+        "col": 0
+      },
+      {
+        "row": 3,
+        "col": 0
+      }
+    ]
+  }
+}

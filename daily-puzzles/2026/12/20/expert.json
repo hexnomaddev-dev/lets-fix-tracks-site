@@ -1,0 +1,99 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-20_expert",
+  "title": "The Last Local",
+  "difficulty": "expert",
+  "gridSize": 13,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 3,
+      "piece": "VERTICAL",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 12,
+      "col": 6,
+      "piece": "BOTTOM_RIGHT",
+      "externalSide": "SOUTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      3,
+      5,
+      4,
+      4,
+      2,
+      5,
+      5,
+      3,
+      2,
+      3,
+      2,
+      2,
+      2
+    ],
+    "cols": [
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      4,
+      6,
+      6,
+      7,
+      7,
+      4
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 4,
+        "col": 11,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 5,
+        "col": 8,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 5,
+        "col": 10,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 5,
+        "col": 9,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 6,
+        "col": 11,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 9,
+        "col": 10,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 3,
+        "col": 10,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 9,
+        "col": 9,
+        "piece": "BOTTOM_RIGHT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
