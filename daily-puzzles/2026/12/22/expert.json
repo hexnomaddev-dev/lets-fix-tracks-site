@@ -1,0 +1,79 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-22_expert",
+  "title": "A Frosted Station",
+  "difficulty": "expert",
+  "gridSize": 13,
+  "terminals": {
+    "start": {
+      "row": 12,
+      "col": 8,
+      "piece": "VERTICAL",
+      "externalSide": "SOUTH"
+    },
+    "destination": {
+      "row": 5,
+      "col": 12,
+      "piece": "TOP_RIGHT",
+      "externalSide": "EAST"
+    }
+  },
+  "clues": {
+    "rows": [
+      0,
+      0,
+      3,
+      3,
+      4,
+      4,
+      1,
+      3,
+      2,
+      2,
+      3,
+      5,
+      4
+    ],
+    "cols": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      3,
+      3,
+      6,
+      6,
+      5,
+      4,
+      2
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 7,
+        "col": 10,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 6,
+        "col": 11,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 4,
+        "col": 12,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 8,
+        "col": 9,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
