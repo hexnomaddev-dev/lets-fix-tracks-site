@@ -1,0 +1,51 @@
+{
+  "format": "lets-fix-tracks.official-daily-package",
+  "schemaVersion": "1.0.0",
+  "date": "2026-12-24",
+  "puzzles": [
+    {
+      "puzzleId": "lft_daily_2026-12-24_easy",
+      "date": "2026-12-24",
+      "difficulty": "easy",
+      "path": "easy.json",
+      "playerFormat": "lets-fix-tracks.player-puzzle",
+      "playerSchemaVersion": "1.0.0",
+      "generatorVersion": "1.2.0",
+      "canonicalHash": "lft_hash_ccf149a1a238f507",
+      "sha256": "7d923aae8816918f913285970cac190be80ca5d9633da8d744fcb6051cb58274"
+    },
+    {
+      "puzzleId": "lft_daily_2026-12-24_medium",
+      "date": "2026-12-24",
+      "difficulty": "medium",
+      "path": "medium.json",
+      "playerFormat": "lets-fix-tracks.player-puzzle",
+      "playerSchemaVersion": "1.0.0",
+      "generatorVersion": "1.2.0",
+      "canonicalHash": "lft_hash_122d17ad2d37ed33",
+      "sha256": "ba4e1fbb137ad9097021b6a941f1fa16c509ddeaaa6e8e297cd4757dc47a7c1e"
+    },
+    {
+      "puzzleId": "lft_daily_2026-12-24_hard",
+      "date": "2026-12-24",
+      "difficulty": "hard",
+      "path": "hard.json",
+      "playerFormat": "lets-fix-tracks.player-puzzle",
+      "playerSchemaVersion": "1.0.0",
+      "generatorVersion": "1.2.0",
+      "canonicalHash": "lft_hash_9306123107281377",
+      "sha256": "6e7c883c419698b7f81cd72aa04c9b5531ee3854baecb7e497d0f6eb5abf85af"
+    },
+    {
+      "puzzleId": "lft_daily_2026-12-24_expert",
+      "date": "2026-12-24",
+      "difficulty": "expert",
+      "path": "expert.json",
+      "playerFormat": "lets-fix-tracks.player-puzzle",
+      "playerSchemaVersion": "1.0.0",
+      "generatorVersion": "1.2.0",
+      "canonicalHash": "lft_hash_5f880d8e25234994",
+      "sha256": "a4ae9e41961f17db408e748fe8bd42d4e1b7fd6f81c80cb870a51e32ad2f3530"
+    }
+  ]
+}

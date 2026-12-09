@@ -1,0 +1,96 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2026-12-24_medium",
+  "title": "Where the Night Trains Cross Again",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 2,
+      "piece": "VERTICAL",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 3,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      1,
+      5,
+      4,
+      8,
+      7,
+      5,
+      0,
+      0,
+      0
+    ],
+    "cols": [
+      1,
+      4,
+      5,
+      5,
+      4,
+      5,
+      3,
+      3,
+      0
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 3,
+        "col": 4,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "piece": "BOTTOM_RIGHT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 5,
+        "col": 2
+      }
+    ]
+  }
+}
