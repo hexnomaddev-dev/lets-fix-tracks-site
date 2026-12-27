@@ -1,6 +1,8 @@
 {
   "format": "lft.publisher-lock",
   "version": 1,
-  "owner": null,
-  "releasedAt": "2026-12-27T16:12:08.294Z"
+  "owner": "actions-52168202495",
+  "kind": "actions",
+  "runId": "52168202495",
+  "expiresAt": "2026-12-27T22:39:07.553Z"
 }
