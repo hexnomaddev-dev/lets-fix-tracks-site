@@ -1,0 +1,64 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2027-01-02_expert",
+  "title": "A Lamplit Signal Box",
+  "difficulty": "expert",
+  "gridSize": 13,
+  "terminals": {
+    "start": {
+      "row": 12,
+      "col": 6,
+      "piece": "BOTTOM_RIGHT",
+      "externalSide": "SOUTH"
+    },
+    "destination": {
+      "row": 6,
+      "col": 12,
+      "piece": "TOP_RIGHT",
+      "externalSide": "EAST"
+    }
+  },
+  "clues": {
+    "rows": [
+      0,
+      0,
+      2,
+      4,
+      4,
+      4,
+      6,
+      2,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    "cols": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      5,
+      5,
+      2,
+      4,
+      3,
+      5,
+      5
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 6,
+        "col": 8,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
